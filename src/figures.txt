@@ -47,7 +47,7 @@ trigeminal-sensory-pathway.jpg | 顔の感覚の経路。1が三叉神経脊髄�
 trigeminal-sensory-nuclei-outputs.jpg | 三叉神経の感覚核を縦に並べた図。右が入ってくる情報(Afferent inputs)、左が情報の送り先(Efferent outputs)。 |
 corneal-reflex.jpg | 角膜反射の経路。左の列が感覚の入り口(V)、右の列が命令の出口(VII)。 | 角膜反射 | 角膜反射
 corneal-reflex-flowchart.jpg | 角膜反射の流れ図。右の角膜を綿で刺激した場合。青が求心路(感覚の入り口)、赤が遠心路(命令の出口)。 | | 角膜反射
-taste-pathway-netter.jpg | 味覚の伝導路(出典:Netter)。舌の各部分から、顔面神経(中間神経)・舌咽神経・迷走神経を通って、延髄の孤束核へ。 | 中間神経, nervus intermedius | 味覚
+facial-nerve-fibers-overview.jpg | 顔面神経の線維の種類と行き先。右上が脳幹の4つの核(運動核・上唾液核・孤束核・三叉神経脊髄路核)。破線が涙と唾液への副交感、点線が舌の前3分の2の味覚、波線が外耳道の皮膚の感覚の線維。左は耳下腺神経叢から出る、表情筋への5本の枝。 | 中間神経, nervus intermedius |
 facial-canal-segments.jpg | 側頭骨の中の顔面神経(黄色)。鼓膜を取り除いて、外耳の側から中耳をのぞいた図(イラスト:Gralapp)。 | 顔面神経管, 膝神経節, 茎乳突孔, アブミ骨筋
 taste-pathway.jpg | 味覚の伝導路。舌の場所ごとに別の神経が味を運び、延髄の孤束核に集まる。 | 味覚, 味蕾 | 味覚
 facial-nerve-branches-glands.jpg | 顔面神経の、骨の中で出る枝とその行き先。左のオレンジ色が脳幹。 | 鼓索神経, 顎下神経節, 顎下腺, 舌下腺
