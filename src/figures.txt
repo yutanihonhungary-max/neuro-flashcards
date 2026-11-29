@@ -58,7 +58,9 @@ chorda-tympani-pathway.jpg | 鼓索神経の道(イラスト:Emily Wu)。顔面�
 lacrimal-gland-innervation.jpg | 涙腺へ向かう神経。緑が副交感神経(涙を出す)、黒が交感神経(涙を抑える)。 | 涙腺, 翼口蓋神経節
 greater-petrosal-pathway.jpg | 大錐体神経の道のりを、右(脳幹の側)から左(涙腺)へ描いた図。紫が顔面神経から来る線維、緑が交感神経の線維。 | 大錐体神経
 corticobulbar-tract.jpg | 皮質核路(皮質延髄路)。大脳皮質の運動野から、脳幹の運動の脳神経核へ向かう道。 | 皮質核路, 皮質延髄路, corticobulbar
-facial-palsy-upper-lower-face.jpg | 大脳皮質から顔の筋までの命令の道。黄と橙は、左右それぞれの大脳皮質から出る命令を色で分けたもの。中枢性と末梢性の顔面麻痺の違いが分かる。 | 顔面神経麻痺, 顔面麻痺, 中枢性麻痺, 末梢性麻痺
+facial-palsy-umn-lmn-pathway.jpg | 大脳皮質から顔の筋までの命令の道。青い楕円は上位運動ニューロン(皮質から顔面神経核まで)の障害で、反対側の顔の下半分だけが麻痺する(中枢性)。赤紫の楕円は下位運動ニューロン(顔面神経)の障害で、同じ側の顔全体が麻痺する(末梢性)。 | 顔面神経麻痺, 顔面麻痺, 中枢性麻痺, 末梢性麻痺
+facial-palsy-peripheral-central-patient.jpg | 末梢性(左)と中枢性(右)の顔面麻痺の顔の見え方。末梢性は額・眉も動かず目も閉じない。中枢性は額・眉が動く。どちらも鼻唇溝が消え、下唇が下がる。 |
+facial-palsy-supranuclear-schematic.jpg | 中枢性と末梢性の麻痺の模式図。大脳の障害(Upper motor lesion)では片側の顔の下半分だけ、顔面神経の障害(Lower motor lesion)では片側の顔全体が麻痺する。 |
 auditory-pathway.jpg | 聴覚の伝導路。右下の蝸牛から、左上の聴覚野まで。 | 聴覚, 蝸牛神経核, 外側毛帯, 上オリーブ, 内側膝状体, Heschl
 vestibular-pathway.jpg | 平衡覚の伝導路。三半規管から前庭神経節を経て前庭神経核へ届き、そこから4か所へ向かう。 | 前庭神経核, 前庭神経節
 olfactory-pathway.jpg | 嗅覚の伝導路。脳を下から見た図で、上が前。 | 嗅球, 嗅索, 嗅覚
