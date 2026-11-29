@@ -66,6 +66,9 @@ def assign(D, path):
             own_first = next((i for i, l in enumerate(pg['b']) if IMG.match(l)), None)
             groups = {byfile[f]['g'] for f in own if f in byfile and byfile[f]['g']}
             cands = []
+            if pg.get('noax'):  # content の @quiz で !noax と書いたページには、ほかの図を足さない
+                pg.pop('ax', None)
+                continue
             for fi, fg in enumerate(figs):
                 if fg['f'] in own or not fg['keys'] or fg['f'] not in home:
                     continue

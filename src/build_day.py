@@ -19,7 +19,7 @@ for d in D:
             for k in ('q','a','n'):
                 if k in c: c[k]=fix(c[k])
 def parse(path):
-    lesson=[];terms=[];facts=[];quiz={};nolink=set();supp=set();qh=None;mode=None
+    lesson=[];terms=[];facts=[];quiz={};nolink=set();supp=set();noax=set();qh=None;mode=None
     for raw in open(path,encoding='utf-8').read().split('\n'):
         line=raw.rstrip()
         if line.startswith('@'): mode=line[1:].strip(); continue
@@ -30,6 +30,7 @@ def parse(path):
             if line.startswith('## '): qh=line[3:].strip(); quiz.setdefault(qh,[])
             elif line.strip()=='!nolink': nolink.add(qh)
             elif line.strip()=='!supp': supp.add(qh)
+            elif line.strip()=='!noax': noax.add(qh)  # ほかのページの図を自動で足さない
             elif '|' in line and not line.startswith('#'):
                 q,ans=[x.strip() for x in line.split('|',1)]; quiz[qh].append({'q':q,'a':ans})
         elif mode in('term','fact') and '|' in line:
@@ -39,9 +40,11 @@ def parse(path):
         if pg['h'] in quiz: pg['qown']=quiz.pop(pg['h'])
         if pg['h'] in nolink: pg['nolink']=True
         if pg['h'] in supp: pg['supp']=True
-    quiz={k:v for k,v in quiz.items() if v or k not in nolink|supp}  # 印だけの見出しは問いなし
+        if pg['h'] in noax: pg['noax']=True
+    quiz={k:v for k,v in quiz.items() if v or k not in nolink|supp|noax}  # 印だけの見出しは問いなし
     assert not quiz, ('quiz heading not found', path, list(quiz))
     assert supp<={p['h'] for p in lesson}, ('supp heading not found', path)
+    assert noax<={p['h'] for p in lesson}, ('noax heading not found', path)
     return lesson,terms,facts
 for i,d in enumerate(D):
     p=f'{APP}/content/d{i+1:02d}.txt'

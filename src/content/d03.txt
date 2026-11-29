@@ -249,11 +249,24 @@ CN VII(facial nerve、顔面神経)は、4つの仕事をする。
 3. chorda tympani(鼓索神経):茎乳突孔の少し上で出て、中耳の中を横切り(鼓膜の裏を通るので「鼓」の字がつく)、頭蓋骨を出て、舌の感覚を担当する V3 の枝(舌神経)に合流する。中身は2種類。
 - 舌の前3分の2の味覚の線維。舌から脳へ向かう。
 - 唾液への副交感の線維。顎の下の submandibular ganglion(顎下神経節)で乗り換え、顎下腺と舌下腺に届く。
-!img taste-pathway.jpg | 味覚の伝導路(Day 4 の図)。このページでは、いちばん上の線(舌の前3分の2)を見る。
-- 「舌前2/3」から出た線が「鼓索N(中間N)」を通る。N は神経のこと。本文の3の鼓索神経で、そのあと中間神経(顔面神経の細い方の根)に入る。
-- 途中の黄色の丸「顔面N 膝神経節」:味覚の1次ニューロンの細胞体がある場所(「顔面神経の、骨の中の道」のページ)。
-- 線は延髄の「孤束核」に届く(「顔面神経の全体像」のページ)。そこから先、視床 VPM と味覚野へ向かう道は Day 4 で学ぶ。
-- 舌の後ろ3分の1(舌咽神経)と喉頭蓋(迷走神経)の線も描かれているが、これも Day 4。
+!img facial-nerve-functions-overview.jpg | 顔面神経の通り道と、3本の枝の仕事の全体図。左上が脳幹、右が枝の行き先。
+- 「Facial nerve nucleus」(顔面神経核)を出た神経は、「CPA」(cerebellopontine angle、小脳橋角。脳幹と小脳の間のすき間で、脳幹を出た所)を通り、「IAC」(internal auditory canal、内耳道)に入る。
+- 「GG」(geniculate ganglion、膝神経節)から右へ出る「GSPN」(greater superficial petrosal nerve、大錐体神経)が「Lacrimation」(涙を出す)へ向かう。本文の1。
+- 「NS」(nerve to stapedius、アブミ骨筋神経。図の凡例の「Nerve to stapes」は書き方の違い)は「stapedius reflex」(アブミ骨筋反射:大きな音で筋が縮む反応)に関わる。本文の2。
+- 「CT」(chorda tympani、鼓索神経)は2本に分かれ、「Taste (anterior 2/3rd tongue)」(舌の前3分の2の味覚)と「Salivation (sublingual and submandibular glands)」(舌下腺と顎下腺の唾液)へ向かう。本文の3の2種類の中身。
+- 3本の枝はどれも「Stylomastoid foramen」(茎乳突孔)より上、つまり骨の中で出る。茎乳突孔を出たあとの線は「Parotid gland」(耳下腺)の中で枝分かれして顔の表情筋へ広がる(「顔面神経の、骨の中の道」のページの最後)。
+!img facial-nerve-middle-ear-branches.jpg | 側頭骨を切って、中耳と顔面神経管の中の顔面神経(黄色)を見た図。左が前(耳管の側)、右が後ろ(乳様突起の側)、上が頭。
+- 上の「Geniculate ganglion」(膝神経節)から左へ出る細い線が「Greater petrosal nerve」(大錐体神経)。本文の1。すぐ下の「Lesser petrosal nerve」(小錐体神経)は舌咽神経の枝で、Day 4 で学ぶ。
+- 太い「Facial nerve [VII]」は膝神経節から後ろ(右)へ進み、下へ向きを変えて「Stylomastoid foramen」(茎乳突孔)まで下る。
+- 「Nerve to stapedius」(アブミ骨筋神経):下りる途中で出る短い枝。行き先の「Stapedius」(アブミ骨筋、赤)は「Pyramidal process」(錐体隆起)という骨の出っぱりの中にあり、「Stapedius, tendon」(腱)で「Stapes」(アブミ骨)を引く。本文の2。
+- 「Chorda tympani」(鼓索神経):茎乳突孔の少し上で出て、上へ戻るように中耳に入り、「Tympanic membrane」(鼓膜)の裏を横切って前(左)へ進み、骨のすき間から頭蓋骨の外へ出る(左下の「Chorda tympani」)。本文の3。このすき間は図では「Petrosphenoidal fissure」と書かれているが、一般には petrotympanic fissure(錐体鼓室裂、次の図)と説明される。
+- 中耳の3つの小さな骨(耳小骨)は、鼓膜の側から「Malleus」(ツチ骨)、「Incus」(キヌタ骨)、「Stapes」(アブミ骨)。「Tensor tympani」(鼓膜張筋)は三叉神経(V3)が動かす筋で、顔面神経とは関係しない。
+- 茎乳突孔を出た直後の「Posterior auricular nerve」(後耳介神経)、「Digastric branch」(顎二腹筋の後腹への枝)、「Stylohyoid branch」(茎突舌骨筋への枝)は、骨の外で出る小さな枝。本文の3本には入らない。
+!img chorda-tympani-pathway.jpg | 鼓索神経の道(イラスト:Emily Wu、2020年)。左は頭蓋骨を外側から見た全体、右は中耳から舌神経までを拡大したもの、右下の枠は上から見た模式図。
+- 左:「Facial nerve (CN VII) in facial canal」(顔面神経管の中の顔面神経)から出た「Chorda tympani」が下へ向かい、「Lingual nerve (V3)」(舌神経)に合流する。下の「Submandibular ganglion」(顎下神経節)は、唾液の線維が乗り換える場所。
+- 右:「Chorda tympani」は、ツチ骨とキヌタ骨の間、「Tympanic membrane」(鼓膜)の裏を通って中耳を横切り、「Petrotympanic fissure」(錐体鼓室裂:側頭骨の、中耳の前の細いすき間)から頭蓋骨の外へ出る。そのあと、「Foramen ovale」(卵円孔)から下りてきた「V3」の枝「Lingual nerve」に合流する。
+- 右下の枠:赤紫の線が「Taste fibers」(味覚の線維)、緑の線が「Parasympathetic fibers」(副交感の線維)。2本は鼓索神経と舌神経の中を一緒に進み、味覚の線は「Tongue」(舌)へ、副交感の線は「Submandibular ganglion」で乗り換えて「Sublingual gland, Submandibular gland」(舌下腺・顎下腺)へ向かう。本文の3の2種類の中身。
+- 「Middle ear」(中耳)より前の「Infratemporal fossa」(側頭下窩)は、頭蓋骨の外の、下顎の枝の内側にある空間。鼓索神経が舌神経に合流するのはここ。
 
 ## 鼓索神経と大錐体神経の行き先を、図で確かめる
 前のページの3本の枝のうち、大錐体神経と鼓索神経がどこへ向かうかを、図で確かめる。
@@ -419,6 +432,9 @@ VII と VIII が入る孔 | 内耳道(internal acoustic meatus)
 口と鼻のまわりの痛みと温度を受ける、脊髄路核の高さ | 上の方
 延髄の下の方から上部頸髄が壊れたとき、最後まで残る場所 | 口のまわり(タマネギ様の感覚解離)
 三叉神経節の別名 | 半月神経節(ガッセル神経節)。星状神経節ではない
+
+## 骨の中で出る3本の枝
+!noax
 
 ## 口頭で答える順番
 !nolink
