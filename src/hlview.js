@@ -4,7 +4,7 @@
 let hlvDay='',hlvCol='',hlvMode=null;
 function hlvCtx(){if(hlvMode==null){try{hlvMode=localStorage.getItem('neuro-hlv-ctx')==='1';}catch(e){hlvMode=false;}}return hlvMode;}
 function hlvRaw(){try{return JSON.parse(localStorage.getItem('neuro-hl-day')||'{}')||{};}catch(e){return {};}}
-function hlvBlockText(line){let m;if(/^!img\s/.test(line))return null;line=line.split('**').join('');if((m=line.match(/^-\s+(.*)$/))||(m=line.match(/^\d+\.\s+(.*)$/)))return m[1];return line;}
+function hlvBlockText(line){let m;if(/^!img\s/.test(line))return null;line=line.split('**').join('').split('!!').join('');if((m=line.match(/^-\s+(.*)$/))||(m=line.match(/^\d+\.\s+(.*)$/)))return m[1];return line;}
 // 保存した塗りを、いまの本文に当てはめる(「読む」で開いたときと同じ付け直し方)
 function hlvPages(){const H=hlvRaw(),out=[];
   Object.keys(H).forEach(k=>{const i=k.indexOf(':');const ci=+k.slice(0,i),h=k.slice(i+1);const D=DECKS[ci];if(!D||!D.lesson)return;

@@ -79,7 +79,7 @@ def assign(D, path):
                     if IMG.match(l):
                         continue
                     for word, excl in fg['keys']:
-                        n = _count(l.replace('**', ''), word, excl)  # **太字** の印は外して数える
+                        n = _count(l.replace('**', '').replace('!!', ''), word, excl)  # **太字** の印は外して数える
                         if n:
                             score += n
                             if first is None:

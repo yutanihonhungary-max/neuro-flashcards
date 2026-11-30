@@ -10,18 +10,22 @@ function hlCol(){try{const c=localStorage.getItem('neuro-hl-col');return c==='x'
 // 段落ごとの塗り(runs)から、1文字ずつの色の並びを作る
 function hlArr(b){const a=new Array(b.text.length).fill(null);b.runs.forEach(([s,e,c])=>{for(let i=s;i<e&&i<a.length;i++)a[i]=c;});return a;}
 function hlRunsOf(a){const r=[];let i=0;while(i<a.length){if(!a[i]){i++;continue;}let j=i;while(j<a.length&&a[j]===a[i])j++;r.push([i,j,a[i]]);i=j;}return r;}
-// 本文の **太字** :印を外した文字を入れ、太字の範囲を data-bold に覚える(塗りの位置は印を外した文字で数える)
-function rich(el,line){const parts=String(line).split('**'),bold=[];let t='',i=0;
-  if(parts.length%2===0){el.textContent=line;return;}
-  parts.forEach((x,k)=>{if(k%2&&x)bold.push(t.length+'-'+(t.length+x.length));t+=x;});
+// 本文の強調:**語句** は太字の青(重要)、!!語句!! は太字の赤(超重要)。印を外した文字を入れ、範囲と段階を data-bold に覚える(塗りの位置は印を外した文字で数える)
+function rich(el,line){line=String(line);const bold=[];let t='',lv=0,st=0,i=0;
+  while(i<line.length){const m=line.substr(i,2);
+    if(m==='**'||m==='!!'){const l=m==='!!'?2:1;
+      if(!lv){lv=l;st=t.length;i+=2;continue;}
+      if(lv===l){if(t.length>st)bold.push(st+'-'+t.length+'-'+l);lv=0;i+=2;continue;}}
+    t+=line[i];i++;}
+  if(lv){el.textContent=line;return;}  // 印が閉じていなければ、そのまま出す
   el.textContent=t;if(bold.length){el.dataset.bold=bold.join(',');hlPaint({el,text:t,runs:[]},null);}}
-function hlBold(el,n){const a=new Array(n).fill(false);(el.dataset.bold||'').split(',').forEach(r=>{if(!r)return;const [s,e]=r.split('-').map(Number);for(let i=s;i<e&&i<n;i++)a[i]=true;});return a;}
+function hlBold(el,n){const a=new Array(n).fill(0);(el.dataset.bold||'').split(',').forEach(r=>{if(!r)return;const [s,e,l]=r.split('-').map(Number);for(let i=s;i<e&&i<n;i++)a[i]=l||1;});return a;}
 function hlPaint(b,dr){const a=hlArr(b);if(dr)for(let i=dr.s;i<dr.e&&i<a.length;i++)a[i]=dr.c;
   const el=b.el,bd=hlBold(el,b.text.length);el.textContent='';let i=0;
   while(i<a.length){let j=i;while(j<a.length&&a[j]===a[i]&&bd[j]===bd[i])j++;const t=b.text.slice(i,j);let n;
     if(a[i]){n=document.createElement('mark');n.className='hl hl-'+a[i];n.dataset.s=i;n.dataset.e=j;n.textContent=t;}
     else n=document.createTextNode(t);
-    if(bd[i]){const st=document.createElement('strong');st.append(n);n=st;}
+    if(bd[i]){const st=document.createElement('strong');st.className='em'+bd[i];st.append(n);n=st;}
     el.append(n);i=j;}}
 // ページを描いたあとに呼ぶ:保存した塗りを本文に戻す(本文が書き直されていたら、同じ文字列を探して付け直す)
 function hlPage(){hlHide();hlDrag=null;hlBlocks=[];

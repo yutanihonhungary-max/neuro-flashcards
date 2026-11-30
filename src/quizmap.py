@@ -15,7 +15,7 @@ COVER = 0.7
 
 
 def _page_tokens(pg):
-    lines = [re.sub(r'^!img\s+\S+\s*\|\s*', '', l).replace('**', '') for l in pg['b']]  # **太字** の印は照合に使わない
+    lines = [re.sub(r'^!img\s+\S+\s*\|\s*', '', l).replace('**', '').replace('!!', '') for l in pg['b']]  # **太字** の印は照合に使わない
     return set(linkmap.tokens(pg['h'] + '\n' + '\n'.join(lines)))
 
 
