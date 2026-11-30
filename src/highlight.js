@@ -10,11 +10,19 @@ function hlCol(){try{const c=localStorage.getItem('neuro-hl-col');return c==='x'
 // 段落ごとの塗り(runs)から、1文字ずつの色の並びを作る
 function hlArr(b){const a=new Array(b.text.length).fill(null);b.runs.forEach(([s,e,c])=>{for(let i=s;i<e&&i<a.length;i++)a[i]=c;});return a;}
 function hlRunsOf(a){const r=[];let i=0;while(i<a.length){if(!a[i]){i++;continue;}let j=i;while(j<a.length&&a[j]===a[i])j++;r.push([i,j,a[i]]);i=j;}return r;}
+// 本文の **太字** :印を外した文字を入れ、太字の範囲を data-bold に覚える(塗りの位置は印を外した文字で数える)
+function rich(el,line){const parts=String(line).split('**'),bold=[];let t='',i=0;
+  if(parts.length%2===0){el.textContent=line;return;}
+  parts.forEach((x,k)=>{if(k%2&&x)bold.push(t.length+'-'+(t.length+x.length));t+=x;});
+  el.textContent=t;if(bold.length){el.dataset.bold=bold.join(',');hlPaint({el,text:t,runs:[]},null);}}
+function hlBold(el,n){const a=new Array(n).fill(false);(el.dataset.bold||'').split(',').forEach(r=>{if(!r)return;const [s,e]=r.split('-').map(Number);for(let i=s;i<e&&i<n;i++)a[i]=true;});return a;}
 function hlPaint(b,dr){const a=hlArr(b);if(dr)for(let i=dr.s;i<dr.e&&i<a.length;i++)a[i]=dr.c;
-  const el=b.el;el.textContent='';let i=0;
-  while(i<a.length){let j=i;while(j<a.length&&a[j]===a[i])j++;const t=b.text.slice(i,j);
-    if(a[i]){const m=document.createElement('mark');m.className='hl hl-'+a[i];m.dataset.s=i;m.dataset.e=j;m.textContent=t;el.append(m);}
-    else el.append(document.createTextNode(t));i=j;}}
+  const el=b.el,bd=hlBold(el,b.text.length);el.textContent='';let i=0;
+  while(i<a.length){let j=i;while(j<a.length&&a[j]===a[i]&&bd[j]===bd[i])j++;const t=b.text.slice(i,j);let n;
+    if(a[i]){n=document.createElement('mark');n.className='hl hl-'+a[i];n.dataset.s=i;n.dataset.e=j;n.textContent=t;}
+    else n=document.createTextNode(t);
+    if(bd[i]){const st=document.createElement('strong');st.append(n);n=st;}
+    el.append(n);i=j;}}
 // ページを描いたあとに呼ぶ:保存した塗りを本文に戻す(本文が書き直されていたら、同じ文字列を探して付け直す)
 function hlPage(){hlHide();hlDrag=null;hlBlocks=[];
   document.querySelectorAll('#reader .rtext [data-bi]').forEach(el=>{hlBlocks[+el.dataset.bi]={el,text:el.textContent,runs:[]};});
