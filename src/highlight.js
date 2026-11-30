@@ -1,7 +1,6 @@
 // ---- 蛍光ペン(「読む」の本文に色を塗る)----
-// 2つの塗り方:
-//  ・文字を選ぶ(長押し/ドラッグ)と色のボタンが出る → 押すと塗る。塗った所をタップすると色を変える・消す。
-//  ・🖍 ボタンでペンモード → 指やマウスで文字の上をなぞると塗れる(スマホは横になぞると塗り、縦の動きはスクロール)。
+// 塗り方は1つ:🖍 ボタンでペンモード → 指やマウスで文字の上をなぞると塗れる(スマホは横になぞると塗り、縦の動きはスクロール)。消しゴムで塗った所をタップすると消える。
+// ペンモードでないときは、文字を選んでも色のボタンは出ない(2026-11-30 に廃止。普通のコピーなどに使える)。
 // 保存:neuro-hl-day = { ページのキー(Day:見出し): [[段落番号, 始め, 終わり, 色, 塗った文字], ...] }。端末間で同期する。
 const HL_KEY='neuro-hl-day',HL_COLS=['y','g','p','b'],HL_NAME={y:'黄',g:'緑',p:'ピンク',b:'青'};
 let hlBlocks=[],hlDrag=null,hlPen=false,hlTarget=null;
@@ -63,16 +62,11 @@ function hlHide(){hlTarget=null;const p=$('hlPop');if(p)p.hidden=true;}
 function hlShow(rect,ranges,onMark){hlTarget=ranges;const p=$('hlPop');p.classList.toggle('onmark',!!onMark);p.hidden=false;
   const w=p.offsetWidth,h=p.offsetHeight;let top=rect.bottom+10;if(top+h>innerHeight-8)top=Math.max(8,rect.top-h-10);
   p.style.top=top+'px';p.style.left=Math.max(8,Math.min(innerWidth-w-8,rect.left+rect.width/2-w/2))+'px';}
-let hlSelT=0;
-document.addEventListener('selectionchange',()=>{if(hlPen||$('read').hidden)return;clearTimeout(hlSelT);hlSelT=setTimeout(()=>{
-  const rs=hlSelRanges();if(rs.length){const sel=getSelection();hlShow(sel.getRangeAt(0).getBoundingClientRect(),rs,false);}
-  else if(hlTarget&&!$('hlPop').classList.contains('onmark'))hlHide();},250);});
+// 文字を選んだときの色のボタンは出さない(塗るのはペンモードだけ。2026-11-30 ユーザーの希望)
 $('hlPop').addEventListener('pointerdown',e=>e.preventDefault());
 $('hlPop').addEventListener('click',e=>{const bt=e.target.closest('button');if(!bt||!hlTarget)return;const c=bt.dataset.c;
   hlApply(hlTarget,c==='x'?null:c);try{getSelection().removeAllRanges();}catch(err){}hlHide();});
-$('reader').addEventListener('click',e=>{if(hlPen)return;const mk=e.target.closest('mark.hl');const sel=getSelection();
-  if(!mk||(sel&&!sel.isCollapsed))return;const bl=mk.closest('[data-bi]');if(!bl)return;
-  hlShow(mk.getBoundingClientRect(),[{bi:+bl.dataset.bi,s:+mk.dataset.s,e:+mk.dataset.e}],true);});
+// 塗った所をタップしたときの色のボタンも出さない(消すのはペンモードの消しゴムで)
 document.addEventListener('pointerdown',e=>{if(!$('hlPop').hidden&&!e.target.closest('#hlPop')&&!e.target.closest('mark.hl'))setTimeout(()=>{if(!hlSelRanges().length)hlHide();},0);});
 $('reader').addEventListener('scroll',()=>{if(hlTarget)hlHide();},{capture:true,passive:true});
 // ---- ペンモード ----
