@@ -139,3 +139,21 @@ facial-nuclei-front.jpg | 顔面神経の核を脳幹の前から見た図。顔
 facial-branches-schematic.jpg | 顔面神経の枝分かれの模式図。膝神経節から大錐体神経、下りる途中でアブミ骨筋神経と鼓索神経、茎乳突孔を出て後耳介神経、耳下腺神経叢。 |
 facial-parotid-plexus.jpg | 耳下腺の中で枝分かれした顔面神経。側頭枝・頬骨枝・頬筋枝・下顎縁枝・頸枝の5本と後耳介神経。 | 耳下腺神経叢, 側頭枝, 頬骨枝, 頬筋枝, 下顎縁枝
 facial-nerve-course-glands.jpg | 顔面神経の副交感と味覚の行き先。大錐体神経→翼突管神経→翼口蓋神経節→涙腺・鼻腺、鼓索神経→舌神経→顎下神経節→顎下腺・舌下腺。青が副交感、緑が味覚、紫が運動、黒が交感。 | 翼突管神経, 鼻腺
+
+# 脊髄(Day 5、2026-11-30)
+spinal-cord-overview.jpg | 脊髄の全体。中央が背骨の中の脊髄(前から)、右が脊髄だけを前と後ろから見た図。頸膨大・腰膨大、脊髄円錐、馬尾、終糸。 | 頸膨大, 腰膨大, cervical enlargement, lumbosacral enlargement
+spinal-cord-section-stained.jpg | 染色した脊髄の断面(上が後ろ)。灰白質が濃く、白質が薄く染まっている。 |
+spinal-cord-levels-nolte.jpg | C8・T10・L2・S4 の断面(髄鞘染色、上が後ろ)。高さによって灰白質の形と白質の量が違う。 | | 脊髄の断面
+spinal-cord-horns.jpg | 胸髄の断面の模式図(上が後ろ)。前角・後角・側角、灰白交連、後根神経節・後根・前根。 | 側角, lateral horn, 灰白交連 | 脊髄の断面
+rexed-laminae-nuclei.jpg | 灰白質の Rexed の層 I〜X(左半分)と核(右半分:膠様質、後角固有核、クラーク核、中間外側核、前角の運動ニューロン)。上が後ろ。 | Rexed, 膠様質, substantia gelatinosa, クラーク核, Clarke, 後角固有核, 中間外側核 | 脊髄の断面
+onuf-nucleus.jpg | 仙髄の断面でのオヌフ核(陰部神経の核)の位置。この図は上が前。 | オヌフ核, Onuf
+anterior-horn-somatotopy.jpg | 前角の運動ニューロンの並び(上が後ろ)。内側が体幹、外側が手足。手足の先ほど後ろ寄り、屈筋は伸筋より後ろ。 |
+spinal-funiculi.jpg | 白質の3つの索(後索・側索・前索)と灰白質の角(上が後ろ)。 | funiculus | 脊髄の断面
+spinal-tract-lamination.jpg | 脊髄の伝導路の中の線維の並び(SLTC)。後索は仙が内側、外側皮質脊髄路と外側脊髄視床路は仙が外側。 | 薄束, 楔状束, fasciculus gracilis, fasciculus cuneatus | 伝導路の断面
+spinal-tracts-map.jpg | 脊髄の断面での主な伝導路の位置(上が後ろ)。青が下行路、緑が上行路。 | 脊髄小脳路, 赤核脊髄路, 外側皮質脊髄路, 前皮質脊髄路 | 伝導路の断面
+lissauer-c-fiber.jpg | 痛みの線維(C 線維)が後根から入り、リッサウアー路で上下に分かれて膠様質に入る図と、サブスタンス P を染めた後角の写真。 | リッサウアー路, Lissauer, C 線維
+dermatome-map.jpg | 皮膚分節(dermatome)の地図(左が前、右が後ろ)。青が頸、赤が胸、緑が腰、紫が仙。 | 皮膚分節, dermatome, デルマトーム
+spinal-artery-adamkiewicz.jpg | 脊髄の動脈。大動脈の分節動脈からアダムキーヴィッツ動脈が前脊髄動脈に入る。右上は前脊髄動脈の梗塞で壊れる範囲。 | アダムキーヴィッツ, Adamkiewicz, 前脊髄動脈, 後脊髄動脈 | 脊髄の血管
+spinal-blood-supply-section.jpg | 脊髄の断面での動脈の範囲。前脊髄動脈が前の3分の2、後脊髄動脈が後ろの3分の1。 | | 脊髄の血管
+spinal-cord-syndromes.jpg | 脊髄の損傷の4つのパターン(Brown-Séquard、前脊髄症候群、後索の損傷、中心性脊髄症候群)。上が後ろ。 | Brown-Séquard, ブラウン・セカール, 前脊髄症候群, 中心性脊髄症候群 | 脊髄の損傷
+brown-sequard-body.jpg | Brown-Séquard 症候群(脊髄の右半分の損傷)。同じ側の脚は運動と後索の感覚、反対側の脚は痛みと温度が消える。 | | 脊髄の損傷
