@@ -21,7 +21,7 @@ def tokens(text):
 
 
 def page_text(pg):
-    lines = [re.sub(r'^!img\s+\S+\s*\|\s*', '', l) for l in pg['b']
+    lines = [re.sub(r'^!img\s+\S+\s*\|\s*', '', l).replace('**', '') for l in pg['b']
              if not l.startswith(('この Day の最後に「口頭で答える順番」', 'そのあとに、補足として発生'))]  # 「今日学ぶこと」の案内文は照合に使わない
     return (pg['h'] + '\n') * 2 + '\n'.join(lines)
 
