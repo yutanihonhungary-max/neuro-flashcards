@@ -17,14 +17,21 @@ function rich(el,line){line=String(line);const bold=[];let t='',lv=0,st=0,i=0;
       if(lv===l){if(t.length>st)bold.push(st+'-'+t.length+'-'+l);lv=0;i+=2;continue;}}
     t+=line[i];i++;}
   if(lv){el.textContent=line;return;}  // 印が閉じていなければ、そのまま出す
-  el.textContent=t;if(bold.length){el.dataset.bold=bold.join(',');hlPaint({el,text:t,runs:[]},null);}}
+  el.textContent=t;if(bold.length)el.dataset.bold=bold.join(',');if(bold.length||/[(\uFF08]/.test(t))hlPaint({el,text:t,runs:[]},null);}
 function hlBold(el,n){const a=new Array(n).fill(0);(el.dataset.bold||'').split(',').forEach(r=>{if(!r)return;const [s,e,l]=r.split('-').map(Number);for(let i=s;i<e&&i<n;i++)a[i]=l||1;});return a;}
+// 括弧 ( ) と(  )の中(括弧ごと)を淡い色にして、まとまりの範囲を見えるようにする。入れ子は外側の括弧の範囲で1つ
+function hlParen(t){const a=new Array(t.length).fill(false);let d=0,st=0;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(c==='('||c==='\uFF08'){if(!d)st=i;d++;}
+    else if((c===')'||c==='\uFF09')&&d){d--;if(!d)for(let k=st;k<=i;k++)a[k]=true;}}
+  return a;}
 function hlPaint(b,dr){const a=hlArr(b);if(dr)for(let i=dr.s;i<dr.e&&i<a.length;i++)a[i]=dr.c;
-  const el=b.el,bd=hlBold(el,b.text.length);el.textContent='';let i=0;
-  while(i<a.length){let j=i;while(j<a.length&&a[j]===a[i]&&bd[j]===bd[i])j++;const t=b.text.slice(i,j);let n;
+  const el=b.el,bd=hlBold(el,b.text.length),pr=hlParen(b.text);el.textContent='';let i=0;
+  while(i<a.length){let j=i;while(j<a.length&&a[j]===a[i]&&bd[j]===bd[i]&&pr[j]===pr[i])j++;const t=b.text.slice(i,j);let n;
     if(a[i]){n=document.createElement('mark');n.className='hl hl-'+a[i];n.dataset.s=i;n.dataset.e=j;n.textContent=t;}
     else n=document.createTextNode(t);
     if(bd[i]){const st=document.createElement('strong');st.className='em'+bd[i];st.append(n);n=st;}
+    if(pr[i]){const sp=document.createElement('span');sp.className='pr';sp.append(n);n=sp;}
     el.append(n);i=j;}}
 // ページを描いたあとに呼ぶ:保存した塗りを本文に戻す(本文が書き直されていたら、同じ文字列を探して付け直す)
 function hlPage(){hlHide();hlDrag=null;hlBlocks=[];

@@ -224,7 +224,7 @@ summary::-webkit-details-marker{display:none}
 .oempty{color:var(--muted);font-size:.9rem}
 .unit.oralbtn{background:var(--surface)}
 #read{box-sizing:border-box;height:100vh;height:100dvh;overflow:hidden;padding:12px 14px 10px;gap:8px}#read .rbar{gap:10px;align-items:center}#read .back{padding:5px 10px;font-size:.85rem}#read .where b{font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#read .rmeta{display:block;font-size:.76rem;font-variant-numeric:tabular-nums}#read .track{height:4px;margin-top:5px}#read .reader{flex:1 1 auto;min-height:0;overflow:hidden;padding:0;gap:0}#read .rtext{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px}#read .rtext .pdone{margin-top:8px}#read .dock{position:relative;margin:0;padding:8px 8px 0;border-bottom:none;flex:none}#read .dock.min{padding-bottom:8px;border-bottom:1px solid var(--line)}#read .dbar{position:absolute;left:14px;right:14px;bottom:6px;pointer-events:none}#read .dbar button{pointer-events:auto;background:color-mix(in srgb,var(--surface) 88%,transparent);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:2px 10px;font-size:.75rem}#read .dtabs button.on{background:var(--violet);color:var(--surface)}#read .dock.min .dbar{position:static}#read .rnav{position:static;margin:0;padding:0;flex:none;gap:8px}#read .rnav button{padding:8px;font-size:.95rem;border-radius:10px}@media (max-width:759.98px){#read .dimg{height:min(var(--figh,clamp(130px,30dvh,340px)),calc(100dvh - 230px));min-height:80px}#read.hasfig .splitter{display:block;flex:none;height:18px;cursor:row-resize;touch-action:none;position:relative}#read.hasfig .splitter::before{content:;position:absolute;left:0;right:0;top:8px;height:2px;background:var(--line)}#read.hasfig .splitter .grip{position:absolute;left:calc(50% - 22px);top:3px;width:44px;height:12px;border-radius:6px;background:var(--surface);border:2px solid var(--violet);box-sizing:border-box}#read.hasfig .splitter:hover::before,#read.hasfig .splitter:focus-visible::before,body.dragging #read.hasfig .splitter::before{background:var(--violet);height:3px}#read.hasfig .dock.min+.splitter{display:none}body.dragging.vsplit{cursor:row-resize}}@media (min-width:760px){#read.hasfig{max-width:none;padding:10px 14px 8px}#read.hasfig .reader{flex-direction:row;align-items:stretch;padding:0}#read.hasfig .dock{position:relative;flex:0 0 calc(var(--figr) * (100% - 22px));display:flex;flex-direction:column;padding:12px 0 12px 12px;border-bottom:none;box-sizing:border-box;min-height:0}#read.hasfig .dimg{flex:1 1 auto;height:auto;min-height:0}#read.hasfig .dbar,#read.hasfig .dock.min .dbar{position:absolute;left:20px;right:8px;bottom:20px}#read.hasfig .splitter .grip{position:absolute;top:calc(50% - 22px);left:5px;margin:0}#read.hasfig .rtext{padding:16px 20px 16px 6px}#read.hasfig .rtext .pdone{width:auto;margin:8px 0 0}#read.hasfig .rnav{width:calc((1 - var(--figr)) * (100% - 22px));margin:0 0 0 auto}}
-.rtext strong{font-weight:700}.rtext strong.em1{color:#1a56c4}.rtext strong.em2{color:#cc1f1f}
+.rtext .pr{color:var(--muted)}.rtext strong{font-weight:700}.rtext strong.em1{color:#1a56c4}.rtext strong.em2{color:#cc1f1f}
 :root[data-theme="dark"] .rtext strong.em1{color:#7fb2ff}:root[data-theme="dark"] .rtext strong.em2{color:#ff7b7b}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .rtext strong.em1{color:#7fb2ff}:root:not([data-theme="light"]) .rtext strong.em2{color:#ff7b7b}}
 .hl-y{--hl:rgba(255,226,0,.5)}.hl-g{--hl:rgba(60,215,110,.4)}.hl-p{--hl:rgba(255,95,170,.36)}.hl-b{--hl:rgba(70,170,255,.38)}
 :root[data-theme="dark"] .hl-y{--hl:rgba(255,215,0,.38)}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hl-y{--hl:rgba(255,215,0,.38)}}
@@ -844,14 +844,21 @@ function rich(el,line){line=String(line);const bold=[];let t='',lv=0,st=0,i=0;
       if(lv===l){if(t.length>st)bold.push(st+'-'+t.length+'-'+l);lv=0;i+=2;continue;}}
     t+=line[i];i++;}
   if(lv){el.textContent=line;return;}  // 印が閉じていなければ、そのまま出す
-  el.textContent=t;if(bold.length){el.dataset.bold=bold.join(',');hlPaint({el,text:t,runs:[]},null);}}
+  el.textContent=t;if(bold.length)el.dataset.bold=bold.join(',');if(bold.length||/[(\uFF08]/.test(t))hlPaint({el,text:t,runs:[]},null);}
 function hlBold(el,n){const a=new Array(n).fill(0);(el.dataset.bold||'').split(',').forEach(r=>{if(!r)return;const [s,e,l]=r.split('-').map(Number);for(let i=s;i<e&&i<n;i++)a[i]=l||1;});return a;}
+// 括弧 ( ) と(  )の中(括弧ごと)を淡い色にして、まとまりの範囲を見えるようにする。入れ子は外側の括弧の範囲で1つ
+function hlParen(t){const a=new Array(t.length).fill(false);let d=0,st=0;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(c==='('||c==='\uFF08'){if(!d)st=i;d++;}
+    else if((c===')'||c==='\uFF09')&&d){d--;if(!d)for(let k=st;k<=i;k++)a[k]=true;}}
+  return a;}
 function hlPaint(b,dr){const a=hlArr(b);if(dr)for(let i=dr.s;i<dr.e&&i<a.length;i++)a[i]=dr.c;
-  const el=b.el,bd=hlBold(el,b.text.length);el.textContent='';let i=0;
-  while(i<a.length){let j=i;while(j<a.length&&a[j]===a[i]&&bd[j]===bd[i])j++;const t=b.text.slice(i,j);let n;
+  const el=b.el,bd=hlBold(el,b.text.length),pr=hlParen(b.text);el.textContent='';let i=0;
+  while(i<a.length){let j=i;while(j<a.length&&a[j]===a[i]&&bd[j]===bd[i]&&pr[j]===pr[i])j++;const t=b.text.slice(i,j);let n;
     if(a[i]){n=document.createElement('mark');n.className='hl hl-'+a[i];n.dataset.s=i;n.dataset.e=j;n.textContent=t;}
     else n=document.createTextNode(t);
     if(bd[i]){const st=document.createElement('strong');st.className='em'+bd[i];st.append(n);n=st;}
+    if(pr[i]){const sp=document.createElement('span');sp.className='pr';sp.append(n);n=sp;}
     el.append(n);i=j;}}
 // ページを描いたあとに呼ぶ:保存した塗りを本文に戻す(本文が書き直されていたら、同じ文字列を探して付け直す)
 function hlPage(){hlHide();hlDrag=null;hlBlocks=[];
