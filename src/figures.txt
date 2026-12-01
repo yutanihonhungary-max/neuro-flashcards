@@ -146,7 +146,9 @@ spinal-cord-section-stained.jpg | 染色した脊髄の断面(上が後ろ)。�
 spinal-cord-levels-nolte.jpg | C8・T10・L2・S4 の断面(髄鞘染色、上が後ろ)。高さによって灰白質の形と白質の量が違う。 | | 脊髄の断面
 spinal-cord-horns.jpg | 胸髄の断面の模式図(上が後ろ)。前角・後角・側角、灰白交連、後根神経節・後根・前根。 | 側角, lateral horn, 灰白交連 | 脊髄の断面
 rexed-laminae-nuclei.jpg | 灰白質の Rexed の層 I〜X(左半分)と核(右半分:膠様質、後角固有核、クラーク核、中間外側核、前角の運動ニューロン)。上が後ろ。 | Rexed, 膠様質, substantia gelatinosa, クラーク核, Clarke, 後角固有核, 中間外側核 | 脊髄の断面
-onuf-nucleus.jpg | 仙髄の断面でのオヌフ核(陰部神経の核)の位置。この図は上が前。 | オヌフ核, Onuf
+clarke-column-section.jpg | 胸髄の染色断面でのクラーク核と、側索の後脊髄小脳路・前脊髄小脳路・外側皮質脊髄路の位置(上が後ろ)。 | Clarke's column, 後脊髄小脳路, 前脊髄小脳路 | 伝導路の断面
+iml-cell-column.jpg | 中間外側細胞柱(交感神経の節前ニューロン)の範囲(T1〜L3)と、胸髄の側角の中の位置。 | intermediolateral cell column, 中間外側細胞柱
+onuf-lamina-ix.jpg | S2 の断面でのオヌフ核(IX 層、前角の外側寄り)と仙髄自律神経核(VII 層)。オヌフ核は骨盤底の筋と括約筋を動かす。 | オヌフ核, Onuf, 仙髄副交感核
 anterior-horn-somatotopy.jpg | 前角の運動ニューロンの並び(上が後ろ)。内側が体幹、外側が手足。手足の先ほど後ろ寄り、屈筋は伸筋より後ろ。 |
 spinal-funiculi.jpg | 白質の3つの索(後索・側索・前索)と灰白質の角(上が後ろ)。 | funiculus | 脊髄の断面
 spinal-tract-lamination.jpg | 脊髄の伝導路の中の線維の並び(SLTC)。後索は仙が内側、外側皮質脊髄路と外側脊髄視床路は仙が外側。 | 薄束, 楔状束, fasciculus gracilis, fasciculus cuneatus | 伝導路の断面
