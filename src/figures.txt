@@ -150,7 +150,7 @@ clarke-column-section.jpg | 胸髄の染色断面でのクラーク核と、側�
 iml-cell-column.jpg | 中間外側細胞柱(交感神経の節前ニューロン)の範囲(T1〜L3)と、胸髄の側角の中の位置。 | intermediolateral cell column, 中間外側細胞柱
 onuf-lamina-ix.jpg | S2 の断面でのオヌフ核(IX 層、前角の外側寄り)と仙髄自律神経核(VII 層)。オヌフ核は骨盤底の筋と括約筋を動かす。 | オヌフ核, Onuf, 仙髄副交感核
 anterior-horn-somatotopy.jpg | 前角の運動ニューロンの並び(上が後ろ)。内側が体幹、外側が手足。手足の先ほど後ろ寄り、屈筋は伸筋より後ろ。 |
-spinal-funiculi.jpg | 白質の3つの索(後索・側索・前索)と灰白質の角(上が後ろ)。 | funiculus | 脊髄の断面
+spinal-funiculi-sulci.jpg | 白質の3つの索(後索・側索・前索)と境目の溝(後正中溝、後中間溝、後外側溝、前外側溝、前正中裂)。上が後ろ。 | funiculus, 後外側溝, 前外側溝, 後中間溝 | 脊髄の断面
 spinal-tract-lamination.jpg | 脊髄の伝導路の中の線維の並び(SLTC)。後索は仙が内側、外側皮質脊髄路と外側脊髄視床路は仙が外側。 | 薄束, 楔状束, fasciculus gracilis, fasciculus cuneatus | 伝導路の断面
 spinal-tracts-map.jpg | 脊髄の断面での主な伝導路の位置(上が後ろ)。青が下行路、緑が上行路。 | 脊髄小脳路, 赤核脊髄路, 外側皮質脊髄路, 前皮質脊髄路 | 伝導路の断面
 lissauer-c-fiber.jpg | 痛みの線維(C 線維)が後根から入り、リッサウアー路で上下に分かれて膠様質に入る図と、サブスタンス P を染めた後角の写真。 | リッサウアー路, Lissauer, C 線維
