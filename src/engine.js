@@ -119,11 +119,11 @@ function resumeLast(){const L=loadLast();if(!L)return;
 function split(t){const m=t.match(/^(\d+)\s+([^(（]+)[(（]?([^)）]*)/);return m?{n:m[1],en:m[2].trim(),ja:m[3]||''}:{n:'',en:t,ja:''};}
 // 試験日に合わせた日付の割り当て(2026-11-25 に作り直し。11/26 開始、12/11 試験)。c は DECKS の番号(Day N なら N-1)
 const EXAM={d:'2026-12-11',w:'金'};
-const PLAN=[
+const PLAN=[  // 日付ごとにやる Day(c は DECKS の番号 = Day 番号 - 1)。12/2 に組み直し:12/1 は Day 7 だけ進んだので、飛ばした Day 6 を 12/2 に入れた
  {d:'2026-11-26',w:'木',c:[0]},{d:'2026-11-27',w:'金',c:[1]},{d:'2026-11-28',w:'土',c:[2]},{d:'2026-11-29',w:'日',c:[3]},
- {d:'2026-11-30',w:'月',c:[4]},{d:'2026-12-01',w:'火',c:[5,6]},{d:'2026-12-02',w:'水',c:[7,8]},{d:'2026-12-03',w:'木',c:[9,10]},
- {d:'2026-12-04',w:'金',c:[11,12]},{d:'2026-12-05',w:'土',c:[13,14]},{d:'2026-12-06',w:'日',c:[15,16]},{d:'2026-12-07',w:'月',c:[17,18]},
- {d:'2026-12-08',w:'火',c:[],note:'予備日:遅れたDayの取り戻しと、各Dayの「復習」'},
+ {d:'2026-11-30',w:'月',c:[4]},{d:'2026-12-01',w:'火',c:[6]},{d:'2026-12-02',w:'水',c:[5,7]},{d:'2026-12-03',w:'木',c:[8,9]},
+ {d:'2026-12-04',w:'金',c:[10,11]},{d:'2026-12-05',w:'土',c:[12,13]},{d:'2026-12-06',w:'日',c:[15,16]},{d:'2026-12-07',w:'月',c:[17,18]},
+ {d:'2026-12-08',w:'火',c:[14],note:'予備日:遅れたDayの取り戻しと、各Dayの「復習」'},
  {d:'2026-12-09',w:'水',c:[19]},{d:'2026-12-10',w:'木',c:[20]}];
 capAll();
 function dnum(iso){const [y,m,d]=iso.split('-').map(Number);return Math.floor(Date.UTC(y,m-1,d)/864e5);}
@@ -166,7 +166,7 @@ function renderToday(){const box=$('today');if(!box)return;box.textContent='';
   box.appendChild(ex);
   const pi=PLAN.findIndex(e=>dnum(e.d)===td);
   const hd=document.createElement('div');hd.className='tdhd';const hb=document.createElement('b');hb.textContent='今日やること';hd.append(hb);
-  if(pi>=0){const sp=document.createElement('span');sp.textContent=mdw(PLAN[pi])+' ・ '+(pi+1)+'日目 / '+PLAN.length;hd.append(sp);}
+  if(pi>=0){const sp=document.createElement('span');sp.textContent=mdw(PLAN[pi])+(PLAN[pi].c.length?' ・ '+PLAN[pi].c.map(ci=>'Day '+(ci+1)).join(' と '):'');hd.append(sp);}
   box.appendChild(hd);
   if(pi>=0){const e=PLAN[pi];
     if(e.note){const nt=document.createElement('p');nt.className='tdnote';nt.textContent=e.note;box.appendChild(nt);}
@@ -196,7 +196,7 @@ function renderHome(){
   order.forEach(o=>{
     if(o.hdr){const e=o.hdr,n=dnum(e.d),hd=document.createElement('div');
       hd.className='dayhdr'+(n===td?' today':n<td?' past':'');
-      const b=document.createElement('b');b.textContent=mdw(e);const sp=document.createElement('span');sp.textContent=(o.pi+1)+'日目 / '+PLAN.length;
+      const b=document.createElement('b');b.textContent=mdw(e);const sp=document.createElement('span');sp.textContent=e.c.length?e.c.map(ci=>'Day '+(ci+1)).join(' と '):'';
       hd.append(b,sp);if(n===td){const t=document.createElement('span');t.className='tbadge';t.textContent='今日';hd.append(t);}
       if(e.note){const nt=document.createElement('span');nt.className='dnote';nt.textContent=e.note;hd.append(nt);}
       box.appendChild(hd);return;}
