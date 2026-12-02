@@ -159,3 +159,16 @@ spinal-artery-adamkiewicz.jpg | 脊髄の動脈。大動脈の分節動脈から
 spinal-blood-supply-section.jpg | 脊髄の断面での動脈の範囲。前脊髄動脈が前の3分の2、後脊髄動脈が後ろの3分の1。 | | 脊髄の血管
 spinal-cord-syndromes.jpg | 脊髄の損傷の4つのパターン(Brown-Séquard、前脊髄症候群、後索の損傷、中心性脊髄症候群)。上が後ろ。 | Brown-Séquard, ブラウン・セカール, 前脊髄症候群, 中心性脊髄症候群 | 脊髄の損傷
 brown-sequard-body.jpg | Brown-Séquard 症候群(脊髄の右半分の損傷)。同じ側の脚は運動と後索の感覚、反対側の脚は痛みと温度が消える。 | | 脊髄の損傷
+
+# 小脳(Day 7、2026-12-02、ユーザーが送った図)
+cerebellum-overview-jp.jpg | 小脳の位置、背面、前面(小脳脚の切り口)、正中断面。第一裂、水平裂、第二裂、後外側裂、小脳扁桃、片葉、小節、小舌。 | 水平裂, 第二裂, horizontal fissure | 小脳の形
+cerebellum-schematic-lobes.jpg | 小脳を上下に広げた模式図(前葉・後葉・片葉小節葉と裂)と、3本の小脳脚が中脳・橋・延髄につながる様子。 | 後外側裂 | 小脳の形
+cerebellum-functional-divisions.jpg | 小脳の3つの区分(脊髄小脳=虫部・傍虫部、橋小脳=半球、前庭小脳=片葉小節葉)。 | 前庭小脳, 脊髄小脳, 大脳小脳, 橋小脳 | 小脳の区分
+cerebellar-nuclei-fged.jpg | 小脳核4つ(室頂核・球状核・栓状核・歯状核)の位置と語呂 Fatty Girls Eat Doughnuts。 | 栓状核, 球状核, 室頂核 | 小脳核
+cerebellar-cortex-layers.jpg | 小脳皮質の3層(分子層・プルキンエ細胞層・顆粒層)と、登上線維・苔状線維・平行線維。 | プルキンエ細胞層 | 小脳皮質
+cerebellar-cortex-circuit.jpg | 小脳皮質の回路(プルキンエ細胞・顆粒細胞・星状細胞・籠細胞・ゴルジ細胞、登上線維・苔状線維、小脳糸球体)。緑の矢印が抑制。 | 登上線維, 小脳糸球体, climbing fibers, 平行線維 | 小脳皮質
+cerebellar-afferents.jpg | 小脳への入力線維7種と通る小脳脚(前庭小脳路、前・後脊髄小脳路、楔状束核小脳路、網様体小脳路、橋小脳路、オリーブ小脳路)。★は索状傍体。 | 中小脳脚, 下小脳脚, 索状傍体, juxtarestiform | 小脳の入力
+cerebellar-efferents.jpg | 小脳からの出力線維(上小脳脚の小脳赤核路・小脳視床路、下小脳脚の小脳前庭核線維・小脳網様体線維)。 | 上小脳脚, 小脳赤核路, 小脳視床路 | 小脳の出力
+cerebro-cerebellar-loop-jp.jpg | 大脳・小脳ループ(運動野→橋核→小脳半球→歯状核→視床VL→運動野)と、赤核→オリーブ核→小脳の輪。 | 小脳ループ |
+cerebellar-syndromes.jpg | 小脳の障害(指鼻試験の測定障害、同側の症状)と、原小脳・古小脳・新小脳の症候群。 | 運動失調, ataxia, 企図振戦, 測定障害 | 小脳の障害
+cerebellar-arteries-jp.jpg | 小脳の3本の動脈(SCA・AICA・PICA)の分布。 | 上小脳動脈, 前下小脳動脈, 後下小脳動脈 | 小脳の動脈
