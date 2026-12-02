@@ -24,7 +24,8 @@ def parse(path):
         line=raw.rstrip()
         if line.startswith('@'): mode=line[1:].strip(); continue
         if mode=='lesson':
-            if line.startswith('## '): lesson.append({'h':line[3:].strip(),'b':[]})
+            if line.strip().startswith('<!--'): continue  # 図の希望メモ(画面には出さない。一覧は src/figwish.py)
+            elif line.startswith('## '): lesson.append({'h':line[3:].strip(),'b':[]})
             elif lesson and line.strip(): lesson[-1]['b'].append(line.strip())
         elif mode=='quiz':
             if line.startswith('## '): qh=line[3:].strip(); quiz.setdefault(qh,[])
