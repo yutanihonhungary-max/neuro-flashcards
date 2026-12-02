@@ -172,3 +172,42 @@ cerebellar-efferents.jpg | 小脳からの出力線維(上小脳脚の小脳赤�
 cerebro-cerebellar-loop-jp.jpg | 大脳・小脳ループ(運動野→橋核→小脳半球→歯状核→視床VL→運動野)と、赤核→オリーブ核→小脳の輪。 | 小脳ループ |
 cerebellar-syndromes.jpg | 小脳の障害(指鼻試験の測定障害、同側の症状)と、原小脳・古小脳・新小脳の症候群。 | 運動失調, ataxia, 企図振戦, 測定障害 | 小脳の障害
 cerebellar-arteries-jp.jpg | 小脳の3本の動脈(SCA・AICA・PICA)の分布。 | 上小脳動脈, 前下小脳動脈, 後下小脳動脈 | 小脳の動脈
+skin-receptors.jpg | 参考図:皮膚の受容器。上は皮膚の立体図、下は5種類を1つずつ並べた図(表皮 Epidermis・真皮 Dermis・皮下組織の順に深くなる)。 |  | 
+corticospinal-levels.jpg | 参考図:皮質脊髄路を、大脳皮質(A)から内包(B)・中脳(C)・橋(D)・延髄(E)・脊髄(F)まで、各高さの断面でたどった図。右上は、各断面を切った高さ。 |  | 
+umn-lmn-signs.jpg | 上位運動ニューロン(赤の矢印)と下位運動ニューロン(緑の矢印)が壊れたときの徴候。 |  | 
+brown-sequard-hemicord.jpg | 脊髄の半分(右 R)が壊れたとき(Brown-Séquard 症候群)の図。灰色の格子が壊れた範囲。 |  | 
+cerebellar-circuit-jp.jpg | 小脳の回路。赤・橙・緑はグルタミン酸で興奮させる細胞、青は GABA でブレーキをかける細胞。 |  | 
+ventricles-csf-flow.jpg | 参考図:脳室と CSF の流れ(矢印)。右は正中断、左は脳室だけを取り出した立体図。赤が脈絡叢。 |  | 
+arachnoid-granulation.jpg | 参考図:頭のてっぺんの前頭断。上矢状静脈洞の中へ、くも膜顆粒(Arachnoid granulation villi)が顔を出す。 |  | 
+thalamus-netter.jpg | 視床。右は左上後方から見た立体図(外髄板と網様核は取り除いてある)、左は右の図の破線の高さで切った断面。 |  | 
+thalamus-lamina-schematic.jpg | 参考図:Y の字の内髄板(Internal medullary lamina)が、視床を前部(Anterior)・内側部(Medial)・外側部(Lateral)に分ける模式図。外側に外髄板と網様核(Reticular nucleus)。 |  | 
+thalamus-nuclei-groups.jpg | 参考図:視床の核の配置(左上後方から見た図)。黄が外側の核、赤が内側の核、紺が前の核。 |  | 
+brain-base-hypothalamus.jpg | 参考図:脳を下から見た図。視交叉の後ろに、漏斗(Infundibulum)・灰白隆起(Tuber cinereum)・乳頭体(Mammillary body)が並ぶ。 |  | 
+pituitary-sagittal.jpg | 参考図:下垂体の正中断面。前葉(Anterior lobe:隆起部・主部・中間部)、後葉(Posterior pituitary lobe)、漏斗と正中隆起(Median eminence)、トルコ鞍(Sella turcica)。 |  | 
+hypophyseal-portal-system.jpg | 視床下部から下垂体への2つの道。左の赤と青が下垂体門脈系(1つ目と2つ目の毛細血管網)、黄色の線が後葉へ伸びる軸索。 |  | 
+basal-ganglia-horizontal.jpg | 参考図:大脳の水平断。外側から島皮質・最外包・前障・外包・被殻・淡蒼球・内包・視床が並ぶ。前の方では内包の内側に尾状核の頭がある。 |  | 
+basal-ganglia-direct-indirect.jpg | 基底核の回路を2つの道に分けた図。水色がグルタミン酸、緑が GABA、赤がドーパミン。dSTR は線条体、SNpc は黒質の緻密部、SNpr は黒質の網様部。 |  | 
+internal-capsule-fibers.jpg | 内包のどこを何が通るか。黄がレンズ核と尾状核の頭、赤が視床、ピンクと水色が内包。 |  | 
+limbic-three-arcs.jpg | 参考図:辺縁系の3重の弧(大脳の内側の面)。紫が外弧(辺縁葉)、黄が中弧、赤が内弧(脳弓)。 |  | 
+hippocampus-trisynaptic.jpg | 参考図:海馬の中の3シナプス回路。嗅内野からの貫通路(Perforant pathway)→ 歯状回 → 苔状線維(Mossy fibers)→ CA3 → シャッファー側枝(Schaffer collaterals)→ CA1 → 海馬台(Subiculum)。 |  | 
+fornix-3d.jpg | 参考図:脳弓の立体図。海馬(灰色)から海馬采(Fimbria)→ 脳弓体 → 脳弓柱 → 乳頭体(青)。前交連(黄)の前を通る交連前線維(Precommissural fornix)は中隔野(Septal area)へ。 |  | 
+papez-circuit-medial.jpg | 参考図:Papez 回路の構造を、大脳の内側の面に青で示した図。 |  | 
+cortex-six-layers.jpg | 参考図:大脳皮質の6層。左は各層の細胞の模式図、右は実際の顕微鏡の切片(上が表面、WM は白質)。 |  | 
+brain-lateral-gyri.jpg | 参考図:大脳を左の外側から見た図。中心溝(Central sulcus)の前が中心前回、後ろが中心後回。 |  | 
+homunculus-motor-sensory.jpg | 参考図:ホムンクルス。左が中心前回(運動)、右が中心後回(感覚)を前頭断にした図。内側の面に足、いちばん下に顔と舌。 |  | 
+brain-inferior-surface.jpg | 参考図:大脳を下から見た図。内側から海馬傍回・(側副溝)・紡錘状回・(後頭側頭溝)・下側頭回。後ろで海馬傍回が舌状回(Lingual gyrus)へ続く。 |  | 
+uncal-herniation.jpg | 参考図:鉤ヘルニア。基底核の出血(Basal ganglia hemorrhage)に押されて、鉤が小脳テントの切れ目から下へはみ出し、同じ側の動眼神経を押す(瞳孔が開く:blown pupil)。 |  | 
+eye-retina-macula.jpg | 眼球の断面と、黄斑(Macula)・中心窩(Fovea)の網膜の拡大。中心窩では、網膜の内側の層が横へよけて、くぼみになっている。 |  | 
+visual-pathway-fields.jpg | 参考図:視覚路を下から見た図。紫が右の視野、緑が左の視野の情報で、視交叉のあとは、紫が右の脳、緑が左の脳へ集まる。 |  | 
+circle-of-willis-inferior.jpg | 参考図:Willis 動脈輪を下から見た図。輪から出る細い枝(穿通枝)も描いてある。 |  | 
+ica-segments-fischer.jpg | 内頸動脈の道すじを横から見た図。頸部 (1) → 錐体部 (2) → 海綿静脈洞部 (3) → 大脳部 (4) の4区分で示している。 |  | 
+cerebral-artery-territories.jpg | 参考図:3本の大脳動脈が養う範囲。青が前大脳動脈、黄が中大脳動脈、赤が後大脳動脈。(A)外側の面、(B)内側の面、(C)下の面。 |  | 
+mca-segments.jpg | 参考図:中大脳動脈の4区分。青が M1(蝶形骨部)、紫が M2(島部)、緑が M3(弁蓋部)、橙が M4(皮質部)。島限(Limen insulae)で上下に分かれる。 |  | 
+pica-segments.jpg | 参考図:後下小脳動脈(PICA)の5区分。紫の前延髄部・外側延髄部、青の扁桃延髄部(下へのループ)、緑の髄帆扁桃部(上へのループ)、赤の皮質部。BA は脳底動脈、VA は椎骨動脈。 |  | 
+meninges-scalp-coronal.jpg | 頭のてっぺんの前頭断。頭皮から脳の表面までの層と、上矢状静脈洞の中へ顔を出すくも膜顆粒。 |  | 
+dural-folds-tentorium.jpg | 参考図:頭蓋の中の硬膜の仕切り。大脳鎌(Falx cerebri)、小脳テント(Tentorium cerebelli)と、その中央の切れ目テント切痕(Tentorial notch)、鞍隔膜(Diaphragma sellae)。 |  | 
+dural-venous-sinuses.jpg | 硬膜静脈洞を横から見た図。 |  | 
+brachial-plexus-uworld.jpg | 参考図:腕神経叢。右から左へ、根(緑)→ 幹(橙)→ 部(水色)→ 束(赤)→ 終枝(黄)。根から長胸神経(Long thoracic nerve)が出る。 |  | 
+radial-nerve-course.jpg | 参考図:橈骨神経の道すじ(右腕を後ろから見た図)。橈骨神経溝(Spiral groove)を回り、肘の外側で浅枝(Superficial branch)と深枝(Deep branch)に分かれ、深枝はフローゼのアーケードをくぐって後骨間神経になる。 |  | 
+hand-sensory-territories.jpg | 参考図:手の皮膚の地図(左が手のひら、右が手の甲)。茶が正中神経、緑が尺骨神経、赤が橈骨神経。濃い色の部分は、その神経だけが担当する固有領域(Exclusive area)。 |  | 
+sciatic-nerve-posterior-thigh.jpg | 坐骨神経(右脚を後ろから見た図)。梨状筋(Piriformis)の下からお尻へ出て、太ももの後ろを下り、膝の上で脛骨神経(Tibial nerve)と総腓骨神経(Common fibular nerve)に分かれる。 |  | 
