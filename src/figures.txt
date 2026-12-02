@@ -21,7 +21,7 @@ extraocular-muscles.jpg | 外眼筋と担当する神経。橙が動眼神経(CN
 cn-3-4-6-nuclei-cross-sections.jpg | III・IV・VI の核の高さで脳幹を横に切った断面。上から①中脳(上丘の高さ)、②中脳(下丘の高さ)、③橋の下部。どの図も上が後ろ、下が前。 | 動眼神経核, 滑車神経核, 外転神経核
 horizontal-vertical-gaze.jpg | 水平注視と垂直注視の経路。紫の筒が MLF(内側縦束)で、橋の外転神経核と中脳の動眼神経核の間を縦につなぐ。黒い実線が左を見るとき、黄色の点線が上を見るときの経路。 | MLF, 内側縦束, PPRF, 注視
 vestibulo-ocular-reflex.jpg | 前庭眼反射。半規管が刺激されると、前庭神経核から MLF(緑の筒)を通って目を動かす核(III・IV・VI)へ信号が行く。実線が縮む外眼筋、点線がゆるむ外眼筋。 | 前庭眼反射, 半規管
-oculomotor-root-red-nucleus.jpg | 上丘の高さで中脳を横に切った断面。動眼神経核(赤)と動眼神経副核(黄)から出た線維が、赤核を通り抜けて前へ出る。 | 赤核, 動眼神経副核, Edinger
+oculomotor-root-red-nucleus.jpg | 上丘の高さで中脳を横に切った断面。動眼神経核(赤)と動眼神経副核(黄)から出た線維が、赤核を通り抜けて前へ出る。 | 赤核!赤核脊髄路, 動眼神経副核, Edinger
 oculomotor-nerve-course.jpg | 動眼神経(青)の通り道を横から見た図。右の中脳の動眼神経核から、左の眼球まで。赤が動脈、黄色が視神経。 | 動眼神経の麻痺
 pcoa-aneurysm-oculomotor.jpg | 右側の頭蓋底を上から見た図で、動眼神経と後交通動脈(PCoA)の位置関係。上が前、右が正中側。左が正常、右が PCoA に動脈瘤ができた例。 | PCoA, 後交通動脈
 orbit-nerves-lateral-view.jpg | 左の眼窩を外側から見た図。左が前で、右の奥が脳幹。滑車神経・動眼神経・外転神経が上眼窩裂から眼窩に入る。 | 上眼窩裂, superior orbital fissure
