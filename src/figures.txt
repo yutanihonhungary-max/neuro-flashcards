@@ -211,3 +211,9 @@ brachial-plexus-uworld.jpg | 参考図:腕神経叢。右から左へ、根(緑)
 radial-nerve-course.jpg | 参考図:橈骨神経の道すじ(右腕を後ろから見た図)。橈骨神経溝(Spiral groove)を回り、肘の外側で浅枝(Superficial branch)と深枝(Deep branch)に分かれ、深枝はフローゼのアーケードをくぐって後骨間神経になる。 |  | 
 hand-sensory-territories.jpg | 参考図:手の皮膚の地図(左が手のひら、右が手の甲)。茶が正中神経、緑が尺骨神経、赤が橈骨神経。濃い色の部分は、その神経だけが担当する固有領域(Exclusive area)。 |  | 
 sciatic-nerve-posterior-thigh.jpg | 坐骨神経(右脚を後ろから見た図)。梨状筋(Piriformis)の下からお尻へ出て、太ももの後ろを下り、膝の上で脛骨神経(Tibial nerve)と総腓骨神経(Common fibular nerve)に分かれる。 |  | 
+csf-circulation-sagittal-jp.jpg | 参考図:脳室と CSF の流れ(正中断、紫の矢印)。左下は、脳室だけを取り出した図。 |  | 
+lateral-ventricle-parts-jp.jpg | 参考図:側脳室の形。左上は右から見た図で、前角・中心部・後角・下角。右は、脳室全体を斜め上から見た図(第三脳室の中を視床間橋が横切る)。 |  | 
+csf-leak-routes-jp.jpg | 髄液漏(CSF が鼻や耳から漏れ出ること)の経路 (1)〜(5) と、漏れた液が CSF かどうかの調べ方。 |  | 
+csf-circulation-classic-jp.jpg | CSF の循環の従来の定説(前頭断の模式図)。脈絡叢 → 室間孔 → 第三脳室 → 中脳水道 → 第四脳室 → 正中口と外側口 → くも膜下腔 → くも膜顆粒から上矢状静脈洞へ。 |  | 
+csf-drainage-hashimoto-jp.jpg | CSF がどこで吸収されるかについての、別の説(橋本説、1992)の模式図。 |  | 
+hydrocephalus-schematic-jp.jpg | 水頭症の模式図。上は正常(脈絡叢で作られた CSF が、脳室からくも膜下腔へ出て、くも膜顆粒から静脈へ)。下は非交通性水頭症(脳室の出口が閉塞し、脳室が広がって、脳実質が薄くなる)。 |  | 
