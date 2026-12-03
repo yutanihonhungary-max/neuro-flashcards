@@ -155,7 +155,7 @@ function renderPage(){const L=DECKS[rd.ci].lesson,pg=L[rd.p],box=$('reader');box
       const fp=document.createElement('p');fp.className='figref';fp.dataset.k=k;const bt=document.createElement('button');bt.type='button';bt.textContent='図'+(k+1);
       bt.addEventListener('click',()=>dockShow(k,true));fp.append(bt,document.createTextNode(m[2]));tx.append(fp);return;}
     if((m=line.match(/^-\s+(.*)$/))){if(kind!=='ul'){list=document.createElement('ul');tx.append(list);kind='ul';}const li=document.createElement('li');li.textContent=m[1];list.append(li);}
-    else if((m=line.match(/^\d+\.\s+(.*)$/))){if(kind!=='ol'){list=document.createElement('ol');tx.append(list);kind='ol';}const li=document.createElement('li');li.textContent=m[1];list.append(li);}
+    else if((m=line.match(/^\d+\.\s+(.*)$/))){{const nn=parseInt(line,10);if(kind!=='ol'||nn!==(+list.dataset.n)+1){list=document.createElement('ol');list.start=nn;tx.append(list);kind='ol';}list.dataset.n=nn;}const li=document.createElement('li');li.textContent=m[1];list.append(li);}
     else{kind='';const p=document.createElement('p');p.textContent=line;tx.append(p);}});
   if(figs.length){const tb=$('dTabs');figs.forEach((f,k)=>{const b=document.createElement('button');b.type='button';b.textContent='図'+(k+1);b.addEventListener('click',()=>dockShow(k,true));tb.append(b);});
     $('dMin').textContent=dockMin()?'大きく':'小さく';$('dMin').addEventListener('click',()=>{const m=!dockMin();try{localStorage.setItem('neuro-dockmin',m?'1':'');}catch(e){}$('dock').classList.toggle('min',m);$('dMin').textContent=m?'大きく':'小さく';});
