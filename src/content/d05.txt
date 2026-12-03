@@ -262,7 +262,7 @@ artery of Adamkiewicz | アダムキーヴィッツ動脈。下部脊髄の主�
 大人の脊髄の下端 | L1–L2
 脊髄円錐より下の神経根の束 | Cauda equina
 脊髄神経の総数 | 31対(C8・T12・L5・S5・Co1)
-ほぼ運動線維だけで、感覚線維(後根)がごくわずかか、ないこともある脊髄神経 | C1
+後根(感覚の線維)がごくわずかか、ないこともある脊髄神経 | C1
 頸膨大の高さ | C5–T1
 腰膨大の髄節の範囲(講義のスライド) | T11–S2
 膨大部が太い理由 | 手足を動かす運動ニューロンが多いから
@@ -276,15 +276,15 @@ Rexed laminae の数 | I〜X の10層
 痛みの中継に関わる層 | I・II・V
 膠様質は何層 | Lamina II
 中心管の周りの層 | Lamina X
-Clarke's nucleus の高さ | C8–L2
-Clarke's nucleus から出る経路 | Dorsal spinocerebellar tract
+Clarke 核(背核)がある高さ | C8–L2
+Clarke 核(背核)から出る経路 | 後脊髄小脳路
 仙髄 S2–S4 の側角にあるもの | 副交感の節前ニューロン
-Onuf's nucleus の高さ | S2(S1–S3)
-Onuf's nucleus から出る神経 | 陰部神経(pudendal nerve)
-Onuf's nucleus が動かす筋 | 肛門・尿道の外括約筋(横紋筋)
+Onuf 核がある高さ | S2(S1–S3)
+Onuf 核から出る神経 | 陰部神経(pudendal nerve)
+Onuf 核が動かす筋 | 肛門・尿道の外括約筋(横紋筋)
 前角の内側群が支配する筋 | 体幹と体の近くの筋
 前角の外側群がある高さ | 膨大部だけ
-前角で伸筋と屈筋の前後関係 | 伸筋が前、屈筋が後ろ
+前角の中での、伸筋と屈筋の運動ニューロンの前後の並び | 伸筋が前、屈筋が後ろ
 白質の3つの索 | 後索・側索・前索
 後索の線維の向き | ほとんど上行
 後索の内側の束 | 薄束(下半身)
@@ -307,8 +307,8 @@ Brown-Séquard で反対側に失われるもの | 痛覚と温度覚
 前脊髄症候群で残る感覚 | 位置覚・振動覚(後索)
 中心性脊髄症候群の原因 | 首の過伸展(狭い頸椎管)
 C6 の dermatome | 母指
-C7 の dermatome | 中指
-C8 の dermatome | 小指
+C7 の皮膚分節(dermatome) | 中指
+C8 の皮膚分節(dermatome) | 小指
 T4 の dermatome | 乳頭
 T10 の dermatome | 臍
 L4 の dermatome | 膝・下腿内側

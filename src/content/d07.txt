@@ -263,42 +263,42 @@ inferior cerebellar peduncle | 下小脳脚。延髄へ、入力が多い
 小脳の仕事を一言で | 運動の誤差の補正(協調)
 小脳障害の症状の総称 | Ataxia(運動失調)
 小脳の正中部の名前 | Vermis
-前葉と後葉を分ける裂 | Primary fissure
-最大の葉 | Posterior lobe
-最小で最も古い葉 | Flocculonodular lobe
+前葉と後葉を分ける裂 | 第一裂(primary fissure)
+最大の葉 | 後葉(posterior lobe)
+最小で最も古い葉 | 片葉小節葉(flocculonodular lobe)
 大後頭孔に押し込まれる構造 | Tonsil
-片葉小節葉の機能区分名 | Vestibulocerebellum(archicerebellum)
-虫部・前葉の機能区分名 | Spinocerebellum(paleocerebellum)
-半球外側の機能区分名 | Cerebrocerebellum(neocerebellum)
+片葉小節葉の機能区分名 | 前庭小脳(vestibulocerebellum、原小脳)
+虫部と傍虫部の機能区分名 | 脊髄小脳(spinocerebellum、古小脳)
+半球外側の機能区分名 | 大脳小脳(cerebrocerebellum、新小脳)
 前庭小脳が担当するもの | バランスと眼の動き
 脊髄小脳が担当するもの | 姿勢・歩行・筋の張り
 大脳小脳が担当するもの | 手足の細かい動きの計画
 深部核の数 | 4つ
-最も外側の深部核 | Dentate nucleus
-最も内側の深部核 | Fastigial nucleus
+最も外側の深部核 | 歯状核(dentate nucleus)
+最も内側の深部核 | 室頂核(fastigial nucleus)
 中位核を構成する2核 | 栓状核と球状核
 半球外側の出力核 | 歯状核
 虫部の出力核 | 室頂核
 小脳皮質の層の数 | 3層
-最表層の名前 | Molecular layer
-最深層の名前 | Granular layer
+最表層の名前 | 分子層(molecular layer)
+最深層の名前 | 顆粒層(granular layer)
 Purkinje 細胞が並ぶ層 | 中間の Purkinje layer
 平行線維はどの細胞の軸索 | 顆粒細胞
 小脳皮質の唯一の出力細胞 | Purkinje 細胞
 Purkinje 細胞の伝達物質 | GABA(抑制)
 Purkinje 細胞の出力先 | 深部核(と外側前庭核)
 唯一の興奮性の介在ニューロン | 顆粒細胞
-抑制性の介在ニューロン3つ | Stellate・basket・Golgi cells
+抑制性の介在ニューロン3つ | 星状細胞・籠細胞・Golgi 細胞
 登上線維の起始 | 下オリーブ核
 登上線維の行き先 | Purkinje 細胞に直接
 苔状線維の行き先 | 顆粒細胞
 苔状線維の起始の例 | 脊髄・橋核・前庭核
-最大の小脳脚 | Middle cerebellar peduncle
+最大の小脳脚 | 中小脳脚(middle cerebellar peduncle)
 中小脳脚の中身 | 橋核からの入力線維だけ
-主な出力が通る脚 | Superior cerebellar peduncle
+主な出力が通る脚 | 上小脳脚(superior cerebellar peduncle)
 上小脳脚がつながる脳幹の部位 | 中脳
 下小脳脚がつながる脳幹の部位 | 延髄
-下オリーブからの登上線維が通る脚 | Inferior cerebellar peduncle
+下オリーブからの登上線維が通る脚 | 下小脳脚(inferior cerebellar peduncle)
 歯状核の出力が向かう視床核 | VL(反対側)
 小脳の障害は体のどちら側に出る | 同じ側
 小脳が同じ側を担当する理由 | 上小脳脚で交叉し、皮質脊髄路で再交叉するから

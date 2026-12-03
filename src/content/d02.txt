@@ -150,7 +150,7 @@ MLF は、体のバランスを感じる**前庭神経核(Day 4)**にもつな�
 
 @term
 red nucleus | 赤核。中脳の被蓋の丸い核で、運動の協調に関わる。動眼神経の線維が通り抜ける
-vertical gaze center | 垂直注視中枢。中脳の視蓋前域。上下の注視
+vertical gaze center | 垂直注視中枢。中脳の上部(視蓋前域の高さ)の riMLF と Cajal 間質核。上下の注視
 superior tarsal plate | 上瞼板。上のまぶたの中の硬い板
 superior tarsal muscle | 上瞼板筋(Müller 筋)。まぶたを少し上げる平滑筋。交感神経
 ptosis | 眼瞼下垂。まぶたが下がること
@@ -179,7 +179,7 @@ miosis / mydriasis | 縮瞳 / 散瞳
 
 @fact
 動眼神経の線維が中脳で通り抜ける核 | 赤核
-上下の注視の中枢がある場所 | 中脳の視蓋前域
+上下の注視の中枢がある場所 | 中脳の上部(視蓋前域の高さ)。riMLF と Cajal 間質核
 上を見るときに縮む筋 | 上直筋と下斜筋(どちらも CN III)
 上眼瞼挙筋の起始 | 眼窩の奥、視神経が入る穴(視神経管)のすぐ上
 上眼瞼挙筋の停止 | 上瞼板の前面と上のまぶた
@@ -193,26 +193,26 @@ Horner 症候群の眼瞼下垂が軽い理由 | 交感神経が動かす上瞼�
 上斜筋の作用 | 目を下・外へ(down and out)
 CN III 核の高さ | 中脳、上丘レベル
 CN IV 核の高さ | 中脳、下丘レベル
-CN VI 核の場所 | 橋、第四脳室床(facial colliculus の下)
+CN VI 核の場所 | 橋。第四脳室の床の、顔面神経丘(facial colliculus)の下
 facial colliculus を作るもの | 外転神経核と、それを回る顔面神経の線維
 III・IV・VI 核をつなぐ線維束 | MLF
-CN III の副交感の核 | Edinger-Westphal nucleus
+CN III の副交感の核 | Edinger-Westphal 核
 EW核の線維が乗り換える神経節 | 毛様体神経節(ciliary ganglion)→ 瞳孔括約筋
-毛様体神経節から眼球へ行く神経 | Short ciliary nerves
+毛様体神経節から眼球へ行く神経 | 短毛様体神経(short ciliary nerves)
 EW核の線維の最終標的2つ | 瞳孔括約筋と毛様体筋
-CN III の副交感線維は神経のどこを走る | 表面(内側寄り)
+CN III の中で、副交感の線維が走る場所 | 表面(内側寄り)
 CN III が出る場所 | 脚間窩(interpeduncular fossa)
 CN III が挟まれて通る2本の動脈 | 上の PCA と下の SCA
-CN III のすぐ内側にある交通動脈 | PCoA(後交通動脈)
+CN III のすぐ上内側を走る交通動脈 | PCoA(後交通動脈)
 PCoA 動脈瘤による CN III 圧迫で最初に出る症状 | 散瞳(瞳孔が開く)
 CN III が眼窩に入る孔 | 上眼窩裂
 CN IV が交叉する場所 | 上髄帆(superior medullary velum)
-CN IV が脳幹から出る場所 | 背側、下丘のすぐ下
+CN IV が脳幹から出る場所 | 脳幹の背側。下丘のすぐ下
 CN VI が脳幹から出る場所 | 橋延髄溝(pontomedullary sulcus)
-CN VI が硬膜をくぐる管 | Dorello's canal
+CN VI が硬膜をくぐる管 | Dorello 管
 海綿静脈洞の「内部」を通る神経 | CN VI(ICA の外側)
 海綿静脈洞の外側壁を通る神経 | III・IV・V1・V2
-対光反射の中継核 | Pretectal nucleus
+対光反射の中継核 | 視蓋前域核(pretectal nucleus)
 対光反射で通らない構造 | 外側膝状体
 片目に光で両目が縮む理由 | 視蓋前域核が左右両方の EW核に投射するから
 近見反射の3要素 | 輻輳・水晶体が厚くなる・縮瞳

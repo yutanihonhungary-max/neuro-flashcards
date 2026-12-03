@@ -276,17 +276,17 @@ interpeduncular fossa | 脚間窩。左右の大脳脚の間、CN III が出る
 
 @fact
 GSE の核を4つ | 動眼神経核・滑車神経核・外転神経核・舌下神経核
-SVE の核を3つ | 三叉神経運動核・顔面神経核・疑核
-SSA の核 | 前庭神経核と蝸牛神経核
+鰓弓運動(SVE)の核を3つ | 三叉神経運動核・顔面神経核・疑核
+特殊体性求心(SSA:聴覚と平衡覚)の核 | 前庭神経核と蝸牛神経核
 SVA と GVA を受ける核 | 孤束核(上が味覚、下が心臓・血管・呼吸)
-核の名前は多くの場合何で決まる | その軸索がどの神経になるか
+核の名前は、多くの場合、何で決まるか | その軸索がどの神経になるか
 CN III に入っている2種類の線維 | 目を動かす筋への線維と、瞳孔を小さくする筋への線維
 副交感神経が作る体の状態 | 休む・食べる状態(心拍を遅く、瞳孔を小さく、分泌、腸を動かす)
 交感神経が作る体の状態 | 戦う・逃げる状態
 副交感神経の出発点2か所 | 脳幹と仙髄
 自律神経が骨格筋への神経と違う点 | 途中の神経節で1回乗り換える
 Edinger-Westphal 核の名前の由来 | 発見した2人の名前
-salivatory の意味 | 唾液の
+salivatory(唾液核の名前)の意味 | 唾液の
 中脳路核の名前の由来 | 中脳にあるから
 脊髄路核の名前の由来 | 脊髄の上の方まで下に伸びているから
 孤束の名前の由来 | 他の束から離れてぽつんと走るから
@@ -304,39 +304,39 @@ salivatory の意味 | 唾液の
 上唾液核の軸索が通る脳神経 | CN VII
 下唾液核の軸索が通る脳神経 | CN IX
 疑核の軸索が通る脳神経 | CN IX と CN X
-感覚の核を床の内側から外側へ | 孤束核 → 前庭神経核 → 三叉神経の核
-延髄の床を正中から外側へ | 舌下神経核 → 迷走神経背側核 → 境界溝 → 孤束核 → 前庭神経核 → 三叉神経脊髄路核
+延髄の断面で、感覚の核を内側から外側へ | 孤束核 → 前庭神経核 → 三叉神経脊髄路核
+延髄の床を正中から外側へ | 舌下神経核 → 迷走神経背側核 → 境界溝 → 孤束核 → 前庭神経核(三叉神経脊髄路核は、さらに外側の深い所)
 橋底部にある神経細胞の集まり | 橋核(pontine nuclei)
 橋核の線維が集まってできる束 | 中小脳脚
 脳幹の後ろから出る唯一の脳神経 | CN IV
 CN V が出る場所 | 橋の外側面
 橋と延髄の境から出る神経を内側から | VI → VII → VIII
-脳幹の3部を上から | midbrain → pons → medulla
-脳幹の後ろに乗っている構造は | Cerebellum(間に第四脳室)
-脳幹の4層を前から | base → tegmentum → ventricular cavity → roof
+脳幹の3部を上から | 中脳 → 橋 → 延髄(midbrain → pons → medulla)
+脳幹の後ろに乗っている構造は | 小脳(cerebellum)。間に第四脳室がある
+脳幹の4層を前から | 底部(base)→ 被蓋(tegmentum)→ 脳室腔 → 蓋(roof)
 下行する運動線維が通る層は | Base
 脳神経の核が入る層は | Tegmentum
 中脳の roof の名前は | Tectum(上丘・下丘)
-中脳の base の名前は | Crus cerebri(大脳脚)
+中脳の底部(base)の名前は | 大脳脚(crus cerebri)
 橋の base の名前は | Ventral (basilar) pons
 延髄の base の名前は | Pyramid
-中脳の脳室腔は | Cerebral aqueduct
-橋と延髄の脳室腔は | Fourth ventricle
-脳幹で運動核は内側・外側のどちら | 内側(感覚は外側)
-運動と感覚の境の溝は | Sulcus limitans
+中脳の脳室腔は | 中脳水道(cerebral aqueduct)
+橋と延髄の脳室腔は | 第四脳室(fourth ventricle)
+脳幹で、運動の核は内側と外側のどちらにある | 内側(感覚は外側)
+運動と感覚の境の溝は | 境界溝(sulcus limitans)
 脊髄の前後配置が脳幹で内外配置になる理由 | 第四脳室が背側で開いて左右に広がったから
-Somatic motor の核を4つ | III・IV・VI・XII
-SVE の核を4つ | V運動核・VII運動核・nucleus ambiguus・XI核
+体性運動(GSE)の核を4つ | III・IV・VI・XII の核
+鰓弓運動(SVE)の核を4つ(副神経核を含める場合) | 三叉神経運動核・顔面神経核・疑核・副神経核
 GVE(副交感)の核を4つ | Edinger-Westphal・上唾液核・下唾液核・迷走神経背側核
-味覚と内臓感覚の核は | Solitary nucleus(孤束核)
-上行する長経路2本 | Spinothalamic tract と medial lemniscus
-下行する長経路2本 | Corticospinal tract と corticobulbar tract
-上行路は脳幹のどの層を通る | Tegmentum
-中脳断面で大脳脚のすぐ背側の構造 | Substantia nigra
+味覚と内臓感覚の核は | 孤束核(solitary nucleus)
+上行する長経路2本 | 脊髄視床路(spinothalamic tract)と内側毛帯(medial lemniscus)
+下行する長経路2本 | 皮質脊髄路(corticospinal tract)と皮質核路(corticobulbar tract)
+上行路が通る、脳幹の層は | Tegmentum
+中脳断面で大脳脚のすぐ背側の構造 | 黒質(substantia nigra)
 中脳断面で被蓋の中心にある丸い核 | Red nucleus
-中脳水道を囲む灰白質 | Periaqueductal gray
-上丘レベルの中脳にある脳神経核 | Oculomotor nucleus(CN III)
-下丘レベルの中脳にある脳神経核 | Trochlear nucleus(CN IV)
+中脳水道を囲む灰白質 | 中脳水道周囲灰白質(periaqueductal gray)
+上丘レベルの中脳にある脳神経核 | 動眼神経核(CN III)
+下丘レベルの中脳にある脳神経核 | 滑車神経核(CN IV)
 CN III が出る場所 | 脚間窩(interpeduncular fossa)
 延髄で錐体の外側にある隆起 | Olive
 CN XII が出る溝 | 錐体とオリーブの間(preolivary sulcus)
@@ -352,7 +352,7 @@ CN IX・X・XI が出る溝 | オリーブの後ろ(retro-olivary sulcus)
 外胚葉の正中が厚くなってできる板 | 神経板(neural plate)
 神経板の正中のへこみと、その両側の盛り上がり | 神経溝(neural groove)と神経ヒダ(neural folds)
 神経ヒダがくっつき始める場所と、進む向き | 胎児の真ん中(のちの首の高さ)から、頭とお尻の両方へ
-頭側神経孔と尾側神経孔が閉じる時期 | 頭側は24日ごろ、尾側は26日ごろ
+頭側神経孔と尾側神経孔が閉じる時期 | 頭側は25日ごろ、尾側は28日ごろ
 ## 管にならずに離れる細胞:神経堤
 !supp
 !nolink

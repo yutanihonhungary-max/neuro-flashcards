@@ -229,39 +229,39 @@ submandibular ganglion | 顎下神経節。顎下腺・舌下腺へ
 涙腺への副交感の経路 | 上唾液核 → 顔面神経(中間神経)→ 大錐体神経 → 翼突管神経 → 翼口蓋神経節 → 頬骨神経 → 涙腺神経 → 涙腺
 三叉神経脊髄路(★の束)とは | 痛みと温度の1次ニューロンの線維が、延髄の脊髄路核まで下りる束
 CN V が脳幹から出る場所 | 橋の外側面
-三叉神経節の別名 | Gasser 神経節(semilunar ganglion)
-三叉神経節がある場所 | Meckel's cave(錐体尖の上)
+三叉神経節の別名(2つ) | 半月神経節、Gasser 神経節
+三叉神経節がある場所 | Meckel 腔(錐体尖の上)
 V1 の出口 | 上眼窩裂
 V2 の出口 | 正円孔(foramen rotundum)
 V3 の出口 | 卵円孔(foramen ovale)
 運動線維を含む枝 | V3 だけ
-V1 の3枝 | Frontal・nasociliary・lacrimal
-V1 の最大の枝 | Frontal nerve
+V1 の3枝 | 前頭神経・鼻毛様体神経・涙腺神経(frontal・nasociliary・lacrimal)
+V1 の最大の枝 | 前頭神経(frontal nerve)
 三叉神経で固有感覚を担う核 | Mesencephalic nucleus
 三叉神経で触覚を担う核 | Main (principal) sensory nucleus
 三叉神経で痛覚・温度覚を担う核 | Spinal trigeminal nucleus
 固有感覚の1次ニューロンの細胞体の場所 | 中脳路核(Gasser 神経節ではない)
 三叉神経運動核が支配する代表の筋 | 咀嚼筋(咬筋・側頭筋・翼突筋)
-顔の触覚の2次線維の名前 | Trigeminal lemniscus
+顔の触覚の2次線維の名前 | 三叉神経毛帯(trigeminal lemniscus)
 顔の感覚が中継される視床核 | VPM
 体の感覚が中継される視床核 | VPL
-角膜反射の求心路 | V1(nasociliary nerve)
+角膜反射の求心路 | V1(鼻毛様体神経、nasociliary nerve)
 角膜反射の遠心路 | CN VII
 下顎反射の求心路と遠心路 | どちらも V3
-顔面神経の3核 | Motor nucleus・上唾液核・孤束核
-顔面神経の副交感の核 | Superior salivatory nucleus
-顔面神経の味覚が届く核 | Solitary nucleus
-副交感と味覚を運ぶ細い根 | Nervus intermedius
+顔面神経の3核 | 運動核・上唾液核・孤束核
+顔面神経の副交感の核 | 上唾液核(superior salivatory nucleus)
+顔面神経の味覚が届く核 | 孤束核(solitary nucleus)
+副交感と味覚を運ぶ細い根 | 中間神経(nervus intermedius)
 顔面神経が脳幹内で回り込む核 | 外転神経核(internal genu)
 顔面神経が出る場所 | 橋延髄溝の外側部(VIII の内側)
 VII と VIII が入る孔 | 内耳道(internal acoustic meatus)
 顔面神経が通る骨の管 | Facial canal
-顔面神経管で曲がる所にある神経節 | Geniculate ganglion
+顔面神経管で曲がる所にある神経節 | 膝神経節(geniculate ganglion)
 顔面神経が頭蓋を出る孔 | 茎乳突孔(stylomastoid foramen)
 耳下腺内で分かれる枝の数 | 5本
-膝神経節から出る枝 | Greater superficial petrosal nerve
+膝神経節から出る枝 | 大錐体神経(greater petrosal nerve)
 大錐体神経の乗り換え駅と標的 | 翼口蓋神経節 → 涙腺
-舌の前2/3の味覚を運ぶ枝 | Chorda tympani
+舌の前2/3の味覚を運ぶ枝 | 鼓索神経(chorda tympani)
 鼓索神経の乗り換え駅と標的 | 顎下神経節 → 顎下腺・舌下腺
 アブミ骨筋の役割 | 大きな音で耳小骨の動きを抑える
 顔面神経核の上半分の皮質支配 | 両側
@@ -277,7 +277,7 @@ VII と VIII が入る孔 | 内耳道(internal acoustic meatus)
 顔の感覚の1次ニューロンの細胞体の集まり | 三叉神経節
 三叉神経の運動の線維の細胞体がある場所 | 脳幹の中の三叉神経運動核(三叉神経節には入らない)
 ## 三叉神経の4つの核
-三叉神経の感覚の核3つと、扱う感覚 | 中脳路核:顎の位置/主感覚核:顔の触覚/脊髄路核:顔の痛みと温度
+三叉神経の感覚の核3つと、扱う感覚 | 中脳路核:顎の筋の伸び(固有感覚)/主感覚核:顔の触覚/脊髄路核:顔の痛みと温度
 脊髄路核が伸びる範囲 | 延髄から上部頸髄
 三叉神経運動核の場所と仕事 | 橋。噛む筋を動かす
 
@@ -291,11 +291,11 @@ VII と VIII が入る孔 | 内耳道(internal acoustic meatus)
 脊髄路核から顔面神経核への道が使われる反射 | 角膜反射
 
 ## 痛みと温度の核の中の、顔の地図(タマネギ様)
-三叉神経が橋に入る場所の名前 | root entry zone
+三叉神経が橋に入る場所の名前 | 神経根進入部(root entry zone)
 痛みと温度の線維が、脳幹に入ってから向かう方向 | 下へ(三叉神経脊髄路を下り、脊髄路核で乗り換える)
 口と鼻のまわりの痛みと温度を受ける、脊髄路核の高さ | 上の方
-延髄の下の方から上部頸髄が壊れたとき、最後まで残る場所 | 口のまわり(タマネギ様の感覚解離)
-三叉神経節の別名 | 半月神経節(ガッセル神経節)。星状神経節ではない
+延髄の下の方から上部頸髄が壊れたとき、最後まで残る場所 | 口のまわり(タマネギの皮のような同心円の分布)
+三叉神経節の別名(2つ) | 半月神経節、Gasser 神経節
 
 ## 骨の中で出る3本の枝
 !noax
