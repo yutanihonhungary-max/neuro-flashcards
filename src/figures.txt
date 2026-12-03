@@ -218,3 +218,5 @@ csf-leak-routes-jp.jpg | 髄液漏(CSF が鼻や耳から漏れ出ること)の�
 csf-circulation-classic-jp.jpg | CSF の循環の従来の定説(前頭断の模式図)。脈絡叢 → 室間孔 → 第三脳室 → 中脳水道 → 第四脳室 → 正中口と外側口 → くも膜下腔 → くも膜顆粒から上矢状静脈洞へ。 |  | 
 csf-drainage-hashimoto-jp.jpg | CSF がどこで吸収されるかについての、別の説(橋本説、1992)の模式図。 |  | 
 hydrocephalus-schematic-jp.jpg | 水頭症の模式図。上は正常(脈絡叢で作られた CSF が、脳室からくも膜下腔へ出て、くも膜顆粒から静脈へ)。下は非交通性水頭症(脳室の出口が閉塞し、脳室が広がって、脳実質が薄くなる)。 |  | 
+
+lateral-ventricle-walls-top.jpg | 側脳室と、壁を作る構造を上から見た図(上が前)。左:側脳室の各部(Frontal horn=前角、Body=体部、Atrium=三角部、Occipital horn=後角、Temporal horn=下角)と、C の字に沿う脳弓(Fornix)。右:尾状核(Caudate、前角と体部の外側)、視床(Thalamus、体部の床の内側)、脳梁(Corpus callosum、天井)。 |  | 
