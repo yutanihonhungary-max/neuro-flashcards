@@ -195,11 +195,11 @@ CN III 核の高さ | 中脳、上丘レベル
 CN IV 核の高さ | 中脳、下丘レベル
 CN VI 核の場所 | 橋。第四脳室の床の、顔面神経丘(facial colliculus)の下
 facial colliculus を作るもの | 外転神経核と、それを回る顔面神経の線維
-III・IV・VI 核をつなぐ線維束 | MLF
+III・IV・VI 核をつなぐ線維束 | 内側縦束(MLF)
 CN III の副交感の核 | Edinger-Westphal 核
-EW核の線維が乗り換える神経節 | 毛様体神経節(ciliary ganglion)→ 瞳孔括約筋
+EW 核(Edinger-Westphal 核)の線維が乗り換える神経節 | 毛様体神経節(ciliary ganglion)。その先は瞳孔括約筋と毛様体筋
 毛様体神経節から眼球へ行く神経 | 短毛様体神経(short ciliary nerves)
-EW核の線維の最終標的2つ | 瞳孔括約筋と毛様体筋
+EW 核の線維が最後に届く2つの筋 | 瞳孔括約筋と毛様体筋
 CN III の中で、副交感の線維が走る場所 | 表面(内側寄り)
 CN III が出る場所 | 脚間窩(interpeduncular fossa)
 CN III が挟まれて通る2本の動脈 | 上の PCA と下の SCA
@@ -219,7 +219,7 @@ CN VI が硬膜をくぐる管 | Dorello 管
 瞳孔散大筋を支配する系 | 交感神経
 交感神経の瞳孔路で乗り換える神経節 | 上頸神経節(superior cervical ganglion)
 Horner 症候群の4徴 | 縮瞳・眼瞼下垂・眼球陥凹・顔の無汗
-水平注視中枢 | PPRF(橋)
+水平注視の中枢は | PPRF(傍正中橋網様体。橋にある)
 右の前頭眼野は両目をどちらへ向ける | 左
 
 @quiz

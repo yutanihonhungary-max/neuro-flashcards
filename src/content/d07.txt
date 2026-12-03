@@ -261,12 +261,12 @@ inferior cerebellar peduncle | 下小脳脚。延髄へ、入力が多い
 上小脳脚から小脳に入る脊髄小脳路 | 前脊髄小脳路
 小脳と大脳を隔てる硬膜 | 小脳テント
 小脳の仕事を一言で | 運動の誤差の補正(協調)
-小脳障害の症状の総称 | Ataxia(運動失調)
-小脳の正中部の名前 | Vermis
+小脳障害の症状の総称 | 運動失調(ataxia)
+小脳の正中部の名前 | 虫部(vermis)
 前葉と後葉を分ける裂 | 第一裂(primary fissure)
 最大の葉 | 後葉(posterior lobe)
 最小で最も古い葉 | 片葉小節葉(flocculonodular lobe)
-大後頭孔に押し込まれる構造 | Tonsil
+大後頭孔に押し込まれる小脳の部分 | 小脳扁桃(tonsil)
 片葉小節葉の機能区分名 | 前庭小脳(vestibulocerebellum、原小脳)
 虫部と傍虫部の機能区分名 | 脊髄小脳(spinocerebellum、古小脳)
 半球外側の機能区分名 | 大脳小脳(cerebrocerebellum、新小脳)
